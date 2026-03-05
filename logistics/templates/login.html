@@ -1,0 +1,38 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Вхід | Таращанський хліб</title>
+  <link rel="icon" type="image/svg+xml" href="{% static 'images/icon.ico' %}">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/login.css' %}">
+</head>
+<body>
+
+  <div class="login-box">
+    <div class="logo">
+      <span>Таращанський хліб</span>
+    </div>
+
+    <h2>Авторизація</h2>
+
+    <form action="client_.html" method="get">
+      <input type="tel" id="phone" placeholder="Номер телефону" required maxlength="13" inputmode="numeric">
+      <input type="email" placeholder="Електронна пошта" required>
+      <div class="password-box">
+        <input type="password" id="password" placeholder="Пароль" required>
+        <span class="toggle-password" onclick="togglePassword()"></span>
+      </div>
+      <button type="submit">Увійти</button>
+    </form>
+
+    <div class="small-text">
+      © 2025. Всі права захищені.
+    </div>
+  </div>
+
+<script src="js/login.js"></script>
+</body>
+</html>

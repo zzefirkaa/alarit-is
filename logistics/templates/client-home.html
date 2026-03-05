@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Панель клієнта | Таращанський хліб</title>
+  <link rel="icon" type="image/svg+xml" href="/images/icon.ico">
+  <link rel="stylesheet" href="css/client-home.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <img src="images/logo.png" alt="logo" class="brand-logo">
+    <span class="brand-name">Таращанський хліб</span>
+  </div>
+
+  <div class="user-box">
+    <span class="user-name">Магазин №12</span>
+    <button class="logout">Вийти</button>
+  </div>
+</header>
+
+  <div class="container">
+
+    <aside class="sidebar">
+      <a href="#" class="active">Головна</a>
+      <a href="#">Створити замовлення</a>
+      <a href="#">Мої замовлення</a>
+      <a href="#">Профіль</a>
+      <a href="#">Про нас</a>
+    </aside>
+
+    <main class="content">
+
+      <h2>Головна</h2>
+
+      <div class="cards">
+
+        <div class="card">
+          <div class="card-value">3</div>
+          <div class="card-title">Активні замовлення</div>
+        </div>
+
+        <div class="card">
+          <div class="card-value">Завтра, 06:30</div>
+          <div class="card-title">Наступна доставка</div>
+        </div>
+
+        <div class="card">
+          <div class="card-value">+ Створити</div>
+          <div class="card-title">Нове замовлення</div>
+        </div>
+
+      </div>
+
+      <h3 class="mt">Останні замовлення</h3>
+
+      <table class="table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Дата</th>
+            <th>Сума</th>
+            <th>Статус</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>#1542</td>
+            <td>12.12.2025</td>
+            <td>315 грн</td>
+            <td class="status s-pending">В обробці</td>
+          </tr>
+
+          <tr>
+            <td>#1535</td>
+            <td>11.12.2025</td>
+            <td>147 грн</td>
+            <td class="status s-success">Доставлено</td>
+          </tr>
+
+          <tr>
+            <td>#1531</td>
+            <td>10.12.2025</td>
+            <td>192 грн</td>
+            <td class="status s-success">Доставлено</td>
+          </tr>
+        </tbody>
+
+      </table>
+
+    </main>
+  </div>
+
+<script src="js/client.js"></script>
+</body>
+</html>

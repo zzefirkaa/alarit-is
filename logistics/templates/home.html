@@ -1,0 +1,43 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Таращанський хліб</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <img src="{% static 'mill_icon.png' %}" alt="Млин Таращанського хліба" class="mill-icon">
+                <h1>Таращанський хліб</h1>
+            </div>
+            
+            <nav class="pill-nav">
+                <a href="#about">Про нас</a>
+                <a href="#products">Продукція</a>
+                <a href="#contacts">Контакти</a>
+                <a href="/admin/" class="operator-btn">Вхід</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="about" class="hero-section">
+            <h2>Ласкаво просимо до нашої пекарні!</h2>
+            <p>Понад 20 років ми випікаємо традиційний та смачний хліб для жителів Таращі та всього краю.</p>
+        </section>
+        
+        <section id="contacts">
+            <h3>Зв'яжіться з нами</h3>
+            <p>Вул. Центральна, 1, м. Тараща. Телефон: (044) 123-45-67.</p>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025. Всі права захищені.</p>
+        </div>
+    </footer>
+</body>
+</html>
